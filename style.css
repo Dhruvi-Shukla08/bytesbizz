@@ -1,0 +1,13 @@
+h2{
+    color:#0f172a;
+}
+
+ul li{
+    padding:10px;
+    font-size:18px;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    transition:0.3s;
+}
